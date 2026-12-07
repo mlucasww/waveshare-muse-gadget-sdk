@@ -34,3 +34,5 @@ secrets/*
 
 # Build output carries the secrets inside its sdkconfig
 build-*/
+# Local secrets written by `elevenlabs onboard`
+/.env
